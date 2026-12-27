@@ -22,7 +22,6 @@ PROVIDERS = {
     'Hulu': 15,
     'HBO Max': 1899,
     'Apple TV+': 350,
-    'Paramount+': 531,
     'Peacock': 386,
     'Starz': 43,
 }
