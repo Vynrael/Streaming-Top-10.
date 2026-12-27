@@ -1,0 +1,1602 @@
+[
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "Movie",
+    "rank": 1,
+    "title": "Revenge",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1620334",
+    "poster": "https://image.tmdb.org/t/p/w500/gZr9x7N980CwcOrTYyY90Y8vokf.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "Movie",
+    "rank": 2,
+    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1457866",
+    "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "Movie",
+    "rank": 3,
+    "title": "Ray Gunn",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/940009",
+    "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "Movie",
+    "rank": 4,
+    "title": "Proxies",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1623160",
+    "poster": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "Movie",
+    "rank": 5,
+    "title": "Jagun Jagun 2 (War of Warriors)",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1860352",
+    "poster": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "Movie",
+    "rank": 6,
+    "title": "Obsession",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1339713",
+    "poster": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "Movie",
+    "rank": 7,
+    "title": "Mission: Cross 2",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1579433",
+    "poster": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "Movie",
+    "rank": 8,
+    "title": "Bad Day",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1515392",
+    "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "Movie",
+    "rank": 9,
+    "title": "Love Actually",
+    "year": "2003",
+    "url": "https://www.themoviedb.org/movie/508",
+    "poster": "https://image.tmdb.org/t/p/w500/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "Movie",
+    "rank": 10,
+    "title": "The Grinch",
+    "year": "2018",
+    "url": "https://www.themoviedb.org/movie/360920",
+    "poster": "https://image.tmdb.org/t/p/w500/Al7DMUp8bqUN4JwXVNxfJYyv5cH.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "TV Show",
+    "rank": 1,
+    "title": "Law & Order",
+    "year": "1990",
+    "url": "https://www.themoviedb.org/tv/549",
+    "poster": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "TV Show",
+    "rank": 2,
+    "title": "Grey's Anatomy",
+    "year": "2005",
+    "url": "https://www.themoviedb.org/tv/1416",
+    "poster": "https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "TV Show",
+    "rank": 3,
+    "title": "NCIS",
+    "year": "2003",
+    "url": "https://www.themoviedb.org/tv/4614",
+    "poster": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "TV Show",
+    "rank": 4,
+    "title": "C.I.D.",
+    "year": "1998",
+    "url": "https://www.themoviedb.org/tv/15226",
+    "poster": "https://image.tmdb.org/t/p/w500/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "TV Show",
+    "rank": 5,
+    "title": "Raw",
+    "year": "1993",
+    "url": "https://www.themoviedb.org/tv/4656",
+    "poster": "https://image.tmdb.org/t/p/w500/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "TV Show",
+    "rank": 6,
+    "title": "FROM",
+    "year": "2022",
+    "url": "https://www.themoviedb.org/tv/124364",
+    "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "TV Show",
+    "rank": 7,
+    "title": "Good Mythical Morning",
+    "year": "2012",
+    "url": "https://www.themoviedb.org/tv/65701",
+    "poster": "https://image.tmdb.org/t/p/w500/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "TV Show",
+    "rank": 8,
+    "title": "Goliath",
+    "year": "2016",
+    "url": "https://www.themoviedb.org/tv/67384",
+    "poster": "https://image.tmdb.org/t/p/w500/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "TV Show",
+    "rank": 9,
+    "title": "Breaking Bad",
+    "year": "2008",
+    "url": "https://www.themoviedb.org/tv/1396",
+    "poster": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Netflix",
+    "type": "TV Show",
+    "rank": 10,
+    "title": "Seinfeld",
+    "year": "1989",
+    "url": "https://www.themoviedb.org/tv/1400",
+    "poster": "https://image.tmdb.org/t/p/w500/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "Movie",
+    "rank": 1,
+    "title": "War of the Worlds",
+    "year": "2025",
+    "url": "https://www.themoviedb.org/movie/755898",
+    "poster": "https://image.tmdb.org/t/p/w500/yvirUYrva23IudARHn3mMGVxWqM.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "Movie",
+    "rank": 2,
+    "title": "Project Hail Mary",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/687163",
+    "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "Movie",
+    "rank": 3,
+    "title": "The Man with the Bag",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1137888",
+    "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "Movie",
+    "rank": 4,
+    "title": "It's a Wonderful Life",
+    "year": "1946",
+    "url": "https://www.themoviedb.org/movie/1585",
+    "poster": "https://image.tmdb.org/t/p/w500/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "Movie",
+    "rank": 5,
+    "title": "Die Hard",
+    "year": "1988",
+    "url": "https://www.themoviedb.org/movie/562",
+    "poster": "https://image.tmdb.org/t/p/w500/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "Movie",
+    "rank": 6,
+    "title": "Elf",
+    "year": "2003",
+    "url": "https://www.themoviedb.org/movie/10719",
+    "poster": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "Movie",
+    "rank": 7,
+    "title": "Blade Runner 2049",
+    "year": "2017",
+    "url": "https://www.themoviedb.org/movie/335984",
+    "poster": "https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "Movie",
+    "rank": 8,
+    "title": "Spider-Man: Across the Spider-Verse",
+    "year": "2023",
+    "url": "https://www.themoviedb.org/movie/569094",
+    "poster": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "Movie",
+    "rank": 9,
+    "title": "Red One",
+    "year": "2024",
+    "url": "https://www.themoviedb.org/movie/845781",
+    "poster": "https://image.tmdb.org/t/p/w500/cdqLnri3NEGcmfnqwk2TSIYtddg.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "Movie",
+    "rank": 10,
+    "title": "Verity",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1283515",
+    "poster": "https://image.tmdb.org/t/p/w500/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "TV Show",
+    "rank": 1,
+    "title": "Tomorrow Is Ours",
+    "year": "2017",
+    "url": "https://www.themoviedb.org/tv/72879",
+    "poster": "https://image.tmdb.org/t/p/w500/n6LIjlzlTFbowOik0EghVJUTysA.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "TV Show",
+    "rank": 2,
+    "title": "Family Guy",
+    "year": "1999",
+    "url": "https://www.themoviedb.org/tv/1434",
+    "poster": "https://image.tmdb.org/t/p/w500/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "TV Show",
+    "rank": 3,
+    "title": "Criminal Minds",
+    "year": "2005",
+    "url": "https://www.themoviedb.org/tv/4057",
+    "poster": "https://image.tmdb.org/t/p/w500/gigxjNnACiXAfrwoMox5WJFgc0I.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "TV Show",
+    "rank": 4,
+    "title": "Supernatural",
+    "year": "2005",
+    "url": "https://www.themoviedb.org/tv/1622",
+    "poster": "https://image.tmdb.org/t/p/w500/8iixmfGx5EIFPdpNvB2JvI3VIqX.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "TV Show",
+    "rank": 5,
+    "title": "Ici tout commence",
+    "year": "2020",
+    "url": "https://www.themoviedb.org/tv/112470",
+    "poster": "https://image.tmdb.org/t/p/w500/umIMGX0BucQ0AFFd3NYrOaV1lMY.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "TV Show",
+    "rank": 6,
+    "title": "Bones",
+    "year": "2005",
+    "url": "https://www.themoviedb.org/tv/1911",
+    "poster": "https://image.tmdb.org/t/p/w500/eyTu5c8LniVciRZIOSHTvvkkgJa.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "TV Show",
+    "rank": 7,
+    "title": "Conan",
+    "year": "2010",
+    "url": "https://www.themoviedb.org/tv/32415",
+    "poster": "https://image.tmdb.org/t/p/w500/oQxrvUhP3ycwnlxIrIMQ9Z3kleq.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "TV Show",
+    "rank": 8,
+    "title": "House",
+    "year": "2004",
+    "url": "https://www.themoviedb.org/tv/1408",
+    "poster": "https://image.tmdb.org/t/p/w500/3Cz7ySOQJmqiuTdrc6CY0r65yDI.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "TV Show",
+    "rank": 9,
+    "title": "Reacher",
+    "year": "2022",
+    "url": "https://www.themoviedb.org/tv/108978",
+    "poster": "https://image.tmdb.org/t/p/w500/f1VCQIG2iCyOookdgOzwtUpwWC0.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Prime Video",
+    "type": "TV Show",
+    "rank": 10,
+    "title": "EastEnders",
+    "year": "1985",
+    "url": "https://www.themoviedb.org/tv/1871",
+    "poster": "https://image.tmdb.org/t/p/w500/ETFWCToRFx45vNAsNexh31ufSE.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "Movie",
+    "rank": 1,
+    "title": "Home Alone",
+    "year": "1990",
+    "url": "https://www.themoviedb.org/movie/771",
+    "poster": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "Movie",
+    "rank": 2,
+    "title": "Recep Ivedik 8 - Part 1: On Tab",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1584720",
+    "poster": "https://image.tmdb.org/t/p/w500/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "Movie",
+    "rank": 3,
+    "title": "Avengers: Infinity War",
+    "year": "2018",
+    "url": "https://www.themoviedb.org/movie/299536",
+    "poster": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "Movie",
+    "rank": 4,
+    "title": "Home Alone 2: Lost in New York",
+    "year": "1992",
+    "url": "https://www.themoviedb.org/movie/772",
+    "poster": "https://image.tmdb.org/t/p/w500/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "Movie",
+    "rank": 5,
+    "title": "The Avengers",
+    "year": "2012",
+    "url": "https://www.themoviedb.org/movie/24428",
+    "poster": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "Movie",
+    "rank": 6,
+    "title": "Avengers: Endgame",
+    "year": "2019",
+    "url": "https://www.themoviedb.org/movie/299534",
+    "poster": "https://image.tmdb.org/t/p/w500/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "Movie",
+    "rank": 7,
+    "title": "Spider-Man: No Way Home",
+    "year": "2021",
+    "url": "https://www.themoviedb.org/movie/634649",
+    "poster": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "Movie",
+    "rank": 8,
+    "title": "The Fantastic 4: First Steps",
+    "year": "2025",
+    "url": "https://www.themoviedb.org/movie/617126",
+    "poster": "https://image.tmdb.org/t/p/w500/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "Movie",
+    "rank": 9,
+    "title": "Iron Man",
+    "year": "2008",
+    "url": "https://www.themoviedb.org/movie/1726",
+    "poster": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "Movie",
+    "rank": 10,
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "year": "2021",
+    "url": "https://www.themoviedb.org/movie/566525",
+    "poster": "https://image.tmdb.org/t/p/w500/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "TV Show",
+    "rank": 1,
+    "title": "The Simpsons",
+    "year": "1989",
+    "url": "https://www.themoviedb.org/tv/456",
+    "poster": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "TV Show",
+    "rank": 2,
+    "title": "Pokémon",
+    "year": "1997",
+    "url": "https://www.themoviedb.org/tv/60572",
+    "poster": "https://image.tmdb.org/t/p/w500/6SltxNQn0MR4PfimSAU07APqgvx.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "TV Show",
+    "rank": 3,
+    "title": "Miraculous: Tales of Ladybug & Cat Noir",
+    "year": "2015",
+    "url": "https://www.themoviedb.org/tv/65334",
+    "poster": "https://image.tmdb.org/t/p/w500/acrtAy8gmxcsEvrDP09MpMSCeDZ.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "TV Show",
+    "rank": 4,
+    "title": "The View",
+    "year": "1997",
+    "url": "https://www.themoviedb.org/tv/2221",
+    "poster": "https://image.tmdb.org/t/p/w500/pEUNIxCMh2jFjUj7u09f4O5CcR4.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "TV Show",
+    "rank": 5,
+    "title": "Loki",
+    "year": "2021",
+    "url": "https://www.themoviedb.org/tv/84958",
+    "poster": "https://image.tmdb.org/t/p/w500/oJdVHUYrjdS2IqiNztVIP4GPB1p.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "TV Show",
+    "rank": 6,
+    "title": "Phineas and Ferb",
+    "year": "2007",
+    "url": "https://www.themoviedb.org/tv/1877",
+    "poster": "https://image.tmdb.org/t/p/w500/g6TidT7be954rrzPPBTIXkSmfXj.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "TV Show",
+    "rank": 7,
+    "title": "Once Upon a Time",
+    "year": "2011",
+    "url": "https://www.themoviedb.org/tv/39272",
+    "poster": "https://image.tmdb.org/t/p/w500/u95scYysMZvBoekSLmMNJjeqXcY.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "TV Show",
+    "rank": 8,
+    "title": "Marvel's Agents of S.H.I.E.L.D.",
+    "year": "2013",
+    "url": "https://www.themoviedb.org/tv/1403",
+    "poster": "https://image.tmdb.org/t/p/w500/cXiETfFK1BTLest5fhTLfDLRdL6.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "TV Show",
+    "rank": 9,
+    "title": "Star Wars: The Clone Wars",
+    "year": "2008",
+    "url": "https://www.themoviedb.org/tv/4194",
+    "poster": "https://image.tmdb.org/t/p/w500/e1nWfnnCVqxS2LeTO3dwGyAsG2V.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Disney+",
+    "type": "TV Show",
+    "rank": 10,
+    "title": "Malcolm in the Middle",
+    "year": "2000",
+    "url": "https://www.themoviedb.org/tv/2004",
+    "poster": "https://image.tmdb.org/t/p/w500/ckLLIsNy3Z0Go1PYHA2PHzVymUA.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "Movie",
+    "rank": 1,
+    "title": "Recep Ivedik 8 - Part 1: On Tab",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1584720",
+    "poster": "https://image.tmdb.org/t/p/w500/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "Movie",
+    "rank": 2,
+    "title": "Home Alone 2: Lost in New York",
+    "year": "1992",
+    "url": "https://www.themoviedb.org/movie/772",
+    "poster": "https://image.tmdb.org/t/p/w500/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "Movie",
+    "rank": 3,
+    "title": "Die Hard",
+    "year": "1988",
+    "url": "https://www.themoviedb.org/movie/562",
+    "poster": "https://image.tmdb.org/t/p/w500/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "Movie",
+    "rank": 4,
+    "title": "The Holiday",
+    "year": "2006",
+    "url": "https://www.themoviedb.org/movie/1581",
+    "poster": "https://image.tmdb.org/t/p/w500/h1ITOpvJN3Tw4Sy60w2QTfYMvdd.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "Movie",
+    "rank": 5,
+    "title": "National Lampoon's Christmas Vacation",
+    "year": "1989",
+    "url": "https://www.themoviedb.org/movie/5825",
+    "poster": "https://image.tmdb.org/t/p/w500/oat42hUw8XzKYUmfy0YLAxYd484.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "Movie",
+    "rank": 6,
+    "title": "The Polar Express",
+    "year": "2004",
+    "url": "https://www.themoviedb.org/movie/5255",
+    "poster": "https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "Movie",
+    "rank": 7,
+    "title": "Runner",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1377237",
+    "poster": "https://image.tmdb.org/t/p/w500/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "Movie",
+    "rank": 8,
+    "title": "A Christmas Story",
+    "year": "1983",
+    "url": "https://www.themoviedb.org/movie/850",
+    "poster": "https://image.tmdb.org/t/p/w500/34nSHYqmb7222tiqiuKqKJmZiQa.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "Movie",
+    "rank": 9,
+    "title": "Home Alone 3",
+    "year": "1997",
+    "url": "https://www.themoviedb.org/movie/9714",
+    "poster": "https://image.tmdb.org/t/p/w500/6uOadrCfle0n2LOOxHbgWEdnrm2.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "Movie",
+    "rank": 10,
+    "title": "Miracle on 34th Street",
+    "year": "1947",
+    "url": "https://www.themoviedb.org/movie/11881",
+    "poster": "https://image.tmdb.org/t/p/w500/vehuIm3y6BeMI7mYjxzaA1H8M0k.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "TV Show",
+    "rank": 1,
+    "title": "Law & Order: Special Victims Unit",
+    "year": "1999",
+    "url": "https://www.themoviedb.org/tv/2734",
+    "poster": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "TV Show",
+    "rank": 2,
+    "title": "Law & Order",
+    "year": "1990",
+    "url": "https://www.themoviedb.org/tv/549",
+    "poster": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "TV Show",
+    "rank": 3,
+    "title": "The Simpsons",
+    "year": "1989",
+    "url": "https://www.themoviedb.org/tv/456",
+    "poster": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "TV Show",
+    "rank": 4,
+    "title": "The Amazing World of Gumball",
+    "year": "2011",
+    "url": "https://www.themoviedb.org/tv/37606",
+    "poster": "https://image.tmdb.org/t/p/w500/VYnnyA2hyxi3VUPgCA71mMtt69.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "TV Show",
+    "rank": 5,
+    "title": "Grey's Anatomy",
+    "year": "2005",
+    "url": "https://www.themoviedb.org/tv/1416",
+    "poster": "https://image.tmdb.org/t/p/w500/gO8Fo47KV1opiutRDdBS5jclTQB.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "TV Show",
+    "rank": 6,
+    "title": "The Mentalist",
+    "year": "2008",
+    "url": "https://www.themoviedb.org/tv/5920",
+    "poster": "https://image.tmdb.org/t/p/w500/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "TV Show",
+    "rank": 7,
+    "title": "The Rookie",
+    "year": "2018",
+    "url": "https://www.themoviedb.org/tv/79744",
+    "poster": "https://image.tmdb.org/t/p/w500/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "TV Show",
+    "rank": 8,
+    "title": "Family Guy",
+    "year": "1999",
+    "url": "https://www.themoviedb.org/tv/1434",
+    "poster": "https://image.tmdb.org/t/p/w500/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "TV Show",
+    "rank": 9,
+    "title": "Only Murders in the Building",
+    "year": "2021",
+    "url": "https://www.themoviedb.org/tv/107113",
+    "poster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Hulu",
+    "type": "TV Show",
+    "rank": 10,
+    "title": "Criminal Minds",
+    "year": "2005",
+    "url": "https://www.themoviedb.org/tv/4057",
+    "poster": "https://image.tmdb.org/t/p/w500/gigxjNnACiXAfrwoMox5WJFgc0I.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "Movie",
+    "rank": 1,
+    "title": "Dune: Part Two",
+    "year": "2024",
+    "url": "https://www.themoviedb.org/movie/693134",
+    "poster": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "Movie",
+    "rank": 2,
+    "title": "Dune",
+    "year": "2021",
+    "url": "https://www.themoviedb.org/movie/438631",
+    "poster": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "Movie",
+    "rank": 3,
+    "title": "Harry Potter and the Philosopher's Stone",
+    "year": "2001",
+    "url": "https://www.themoviedb.org/movie/671",
+    "poster": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "Movie",
+    "rank": 4,
+    "title": "The Dark Knight",
+    "year": "2008",
+    "url": "https://www.themoviedb.org/movie/155",
+    "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "Movie",
+    "rank": 5,
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": "2001",
+    "url": "https://www.themoviedb.org/movie/120",
+    "poster": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "Movie",
+    "rank": 6,
+    "title": "Spirited Away",
+    "year": "2001",
+    "url": "https://www.themoviedb.org/movie/129",
+    "poster": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "Movie",
+    "rank": 7,
+    "title": "National Lampoon's Christmas Vacation",
+    "year": "1989",
+    "url": "https://www.themoviedb.org/movie/5825",
+    "poster": "https://image.tmdb.org/t/p/w500/oat42hUw8XzKYUmfy0YLAxYd484.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "Movie",
+    "rank": 8,
+    "title": "The Polar Express",
+    "year": "2004",
+    "url": "https://www.themoviedb.org/movie/5255",
+    "poster": "https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "Movie",
+    "rank": 9,
+    "title": "Elf",
+    "year": "2003",
+    "url": "https://www.themoviedb.org/movie/10719",
+    "poster": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "Movie",
+    "rank": 10,
+    "title": "The Lord of the Rings: The Return of the King",
+    "year": "2003",
+    "url": "https://www.themoviedb.org/movie/122",
+    "poster": "https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "TV Show",
+    "rank": 1,
+    "title": "Game of Thrones",
+    "year": "2011",
+    "url": "https://www.themoviedb.org/tv/1399",
+    "poster": "https://image.tmdb.org/t/p/w500/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "TV Show",
+    "rank": 2,
+    "title": "Friends",
+    "year": "1994",
+    "url": "https://www.themoviedb.org/tv/1668",
+    "poster": "https://image.tmdb.org/t/p/w500/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "TV Show",
+    "rank": 3,
+    "title": "South Park",
+    "year": "1997",
+    "url": "https://www.themoviedb.org/tv/2190",
+    "poster": "https://image.tmdb.org/t/p/w500/k7n2EVge7G77eMr3brztRGG1fFU.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "TV Show",
+    "rank": 4,
+    "title": "The Gilded Age",
+    "year": "2022",
+    "url": "https://www.themoviedb.org/tv/81723",
+    "poster": "https://image.tmdb.org/t/p/w500/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "TV Show",
+    "rank": 5,
+    "title": "Teen Titans Go!",
+    "year": "2013",
+    "url": "https://www.themoviedb.org/tv/45140",
+    "poster": "https://image.tmdb.org/t/p/w500/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "TV Show",
+    "rank": 6,
+    "title": "PAW Patrol",
+    "year": "2013",
+    "url": "https://www.themoviedb.org/tv/57532",
+    "poster": "https://image.tmdb.org/t/p/w500/8HXkgUBO5OF8ZK9XbY69RM4S5rv.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "TV Show",
+    "rank": 7,
+    "title": "Real Time with Bill Maher",
+    "year": "2003",
+    "url": "https://www.themoviedb.org/tv/4419",
+    "poster": "https://image.tmdb.org/t/p/w500/pbpoLLp4kvnYVfnEGiEhagpJuVZ.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "TV Show",
+    "rank": 8,
+    "title": "The Vampire Diaries",
+    "year": "2009",
+    "url": "https://www.themoviedb.org/tv/18165",
+    "poster": "https://image.tmdb.org/t/p/w500/aBkVgChtyyJaHyZh1gfd8DbzQon.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "TV Show",
+    "rank": 9,
+    "title": "Rick and Morty",
+    "year": "2013",
+    "url": "https://www.themoviedb.org/tv/60625",
+    "poster": "https://image.tmdb.org/t/p/w500/owhkU6KRqdXoUQpjV8uyZGPtX58.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "HBO Max",
+    "type": "TV Show",
+    "rank": 10,
+    "title": "Sesame Street",
+    "year": "1969",
+    "url": "https://www.themoviedb.org/tv/502",
+    "poster": "https://image.tmdb.org/t/p/w500/14k9BfZ2p4rQBMeJ5crKTfUZVwD.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "Movie",
+    "rank": 1,
+    "title": "Interstellar",
+    "year": "2014",
+    "url": "https://www.themoviedb.org/movie/157336",
+    "poster": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "Movie",
+    "rank": 2,
+    "title": "Titanic",
+    "year": "1997",
+    "url": "https://www.themoviedb.org/movie/597",
+    "poster": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "Movie",
+    "rank": 3,
+    "title": "F1",
+    "year": "2025",
+    "url": "https://www.themoviedb.org/movie/911430",
+    "poster": "https://image.tmdb.org/t/p/w500/9PXZIUsSDh4alB80jheWX4fhZmy.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "Movie",
+    "rank": 4,
+    "title": "Shutter Island",
+    "year": "2010",
+    "url": "https://www.themoviedb.org/movie/11324",
+    "poster": "https://image.tmdb.org/t/p/w500/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "Movie",
+    "rank": 5,
+    "title": "The Notebook",
+    "year": "2004",
+    "url": "https://www.themoviedb.org/movie/11036",
+    "poster": "https://image.tmdb.org/t/p/w500/rNzQyW4f8B8cQeg7Dgj3n6eT5k9.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "Movie",
+    "rank": 6,
+    "title": "Dead Poets Society",
+    "year": "1989",
+    "url": "https://www.themoviedb.org/movie/207",
+    "poster": "https://image.tmdb.org/t/p/w500/erzbMlcNHOdx24AXOcn2ZKA7R1q.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "Movie",
+    "rank": 7,
+    "title": "The Gorge",
+    "year": "2025",
+    "url": "https://www.themoviedb.org/movie/950396",
+    "poster": "https://image.tmdb.org/t/p/w500/7iMBZzVZtG0oBug4TfqDb9ZxAOa.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "Movie",
+    "rank": 8,
+    "title": "Tenzing",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1288069",
+    "poster": "https://image.tmdb.org/t/p/w500/eI0QW02PYqhnmIvLRdn9vrfVVP7.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "Movie",
+    "rank": 9,
+    "title": "Way of the Warrior Kid",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1280115",
+    "poster": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "Movie",
+    "rank": 10,
+    "title": "A Charlie Brown Christmas",
+    "year": "1965",
+    "url": "https://www.themoviedb.org/movie/13187",
+    "poster": "https://image.tmdb.org/t/p/w500/6fDmxNVFGSYlVR01zbYSZ4M0lU0.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "TV Show",
+    "rank": 1,
+    "title": "Bad Monkey",
+    "year": "2024",
+    "url": "https://www.themoviedb.org/tv/130853",
+    "poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "TV Show",
+    "rank": 2,
+    "title": "Nocturne",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/tv/292741",
+    "poster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "TV Show",
+    "rank": 3,
+    "title": "Slow Horses",
+    "year": "2022",
+    "url": "https://www.themoviedb.org/tv/95480",
+    "poster": "https://image.tmdb.org/t/p/w500/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "TV Show",
+    "rank": 4,
+    "title": "Silo",
+    "year": "2023",
+    "url": "https://www.themoviedb.org/tv/125988",
+    "poster": "https://image.tmdb.org/t/p/w500/r2QXomqKjkKHVtYGGtkf2l2Y7go.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "TV Show",
+    "rank": 5,
+    "title": "Ted Lasso",
+    "year": "2020",
+    "url": "https://www.themoviedb.org/tv/97546",
+    "poster": "https://image.tmdb.org/t/p/w500/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "TV Show",
+    "rank": 6,
+    "title": "12 12 12",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/tv/254630",
+    "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "TV Show",
+    "rank": 7,
+    "title": "Severance",
+    "year": "2022",
+    "url": "https://www.themoviedb.org/tv/95396",
+    "poster": "https://image.tmdb.org/t/p/w500/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "TV Show",
+    "rank": 8,
+    "title": "Stick",
+    "year": "2025",
+    "url": "https://www.themoviedb.org/tv/248830",
+    "poster": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "TV Show",
+    "rank": 9,
+    "title": "For All Mankind",
+    "year": "2019",
+    "url": "https://www.themoviedb.org/tv/87917",
+    "poster": "https://image.tmdb.org/t/p/w500/JP3DItWMbrrLiKR5AYUfpsNf2b.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Apple TV+",
+    "type": "TV Show",
+    "rank": 10,
+    "title": "Widow's Bay",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/tv/270476",
+    "poster": "https://image.tmdb.org/t/p/w500/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "Movie",
+    "rank": 1,
+    "title": "Oppenheimer",
+    "year": "2023",
+    "url": "https://www.themoviedb.org/movie/872585",
+    "poster": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "Movie",
+    "rank": 2,
+    "title": "How the Grinch Stole Christmas",
+    "year": "2000",
+    "url": "https://www.themoviedb.org/movie/8871",
+    "poster": "https://image.tmdb.org/t/p/w500/1WZbbPApEivA421gCOluuzMMKCk.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "Movie",
+    "rank": 3,
+    "title": "It's a Wonderful Life",
+    "year": "1946",
+    "url": "https://www.themoviedb.org/movie/1585",
+    "poster": "https://image.tmdb.org/t/p/w500/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "Movie",
+    "rank": 4,
+    "title": "Love Actually",
+    "year": "2003",
+    "url": "https://www.themoviedb.org/movie/508",
+    "poster": "https://image.tmdb.org/t/p/w500/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "Movie",
+    "rank": 5,
+    "title": "Disclosure Day",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1275779",
+    "poster": "https://image.tmdb.org/t/p/w500/AnJ8IQJI23hNpYXVNaythu061Ru.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "Movie",
+    "rank": 6,
+    "title": "Alien",
+    "year": "1979",
+    "url": "https://www.themoviedb.org/movie/348",
+    "poster": "https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "Movie",
+    "rank": 7,
+    "title": "Shrek",
+    "year": "2001",
+    "url": "https://www.themoviedb.org/movie/808",
+    "poster": "https://image.tmdb.org/t/p/w500/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "Movie",
+    "rank": 8,
+    "title": "Gladiator",
+    "year": "2000",
+    "url": "https://www.themoviedb.org/movie/98",
+    "poster": "https://image.tmdb.org/t/p/w500/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "Movie",
+    "rank": 9,
+    "title": "The Holdovers",
+    "year": "2023",
+    "url": "https://www.themoviedb.org/movie/840430",
+    "poster": "https://image.tmdb.org/t/p/w500/VHSzNBTwxV8vh7wylo7O9CLdac.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "Movie",
+    "rank": 10,
+    "title": "Schindler's List",
+    "year": "1993",
+    "url": "https://www.themoviedb.org/movie/424",
+    "poster": "https://image.tmdb.org/t/p/w500/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "TV Show",
+    "rank": 1,
+    "title": "Watch What Happens Live with Andy Cohen",
+    "year": "2009",
+    "url": "https://www.themoviedb.org/tv/22980",
+    "poster": "https://image.tmdb.org/t/p/w500/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "TV Show",
+    "rank": 2,
+    "title": "Law & Order: Special Victims Unit",
+    "year": "1999",
+    "url": "https://www.themoviedb.org/tv/2734",
+    "poster": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "TV Show",
+    "rank": 3,
+    "title": "Law & Order",
+    "year": "1990",
+    "url": "https://www.themoviedb.org/tv/549",
+    "poster": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "TV Show",
+    "rank": 4,
+    "title": "The Tonight Show Starring Jimmy Fallon",
+    "year": "2014",
+    "url": "https://www.themoviedb.org/tv/59941",
+    "poster": "https://image.tmdb.org/t/p/w500/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "TV Show",
+    "rank": 5,
+    "title": "Late Night with Seth Meyers",
+    "year": "2014",
+    "url": "https://www.themoviedb.org/tv/61818",
+    "poster": "https://image.tmdb.org/t/p/w500/u0ttHM5ZQCvnfL0lkueEgS4h2nI.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "TV Show",
+    "rank": 6,
+    "title": "Supernatural",
+    "year": "2005",
+    "url": "https://www.themoviedb.org/tv/1622",
+    "poster": "https://image.tmdb.org/t/p/w500/8iixmfGx5EIFPdpNvB2JvI3VIqX.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "TV Show",
+    "rank": 7,
+    "title": "Bones",
+    "year": "2005",
+    "url": "https://www.themoviedb.org/tv/1911",
+    "poster": "https://image.tmdb.org/t/p/w500/eyTu5c8LniVciRZIOSHTvvkkgJa.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "TV Show",
+    "rank": 8,
+    "title": "The Office",
+    "year": "2005",
+    "url": "https://www.themoviedb.org/tv/2316",
+    "poster": "https://image.tmdb.org/t/p/w500/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "TV Show",
+    "rank": 9,
+    "title": "Modern Family",
+    "year": "2009",
+    "url": "https://www.themoviedb.org/tv/1421",
+    "poster": "https://image.tmdb.org/t/p/w500/klL4yhwiU8aF4AuF5dCfJA9sRnS.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Peacock",
+    "type": "TV Show",
+    "rank": 10,
+    "title": "Law & Order: Criminal Intent",
+    "year": "2001",
+    "url": "https://www.themoviedb.org/tv/4601",
+    "poster": "https://image.tmdb.org/t/p/w500/zwqeNcgITL8ixEVVhe1dCnMQksq.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "Movie",
+    "rank": 1,
+    "title": "Avengers: Age of Ultron",
+    "year": "2015",
+    "url": "https://www.themoviedb.org/movie/99861",
+    "poster": "https://image.tmdb.org/t/p/w500/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "Movie",
+    "rank": 2,
+    "title": "Michael",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/936075",
+    "poster": "https://image.tmdb.org/t/p/w500/dueFqKLvjftnELZaGYwY7xinfaI.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "Movie",
+    "rank": 3,
+    "title": "Mutiny",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1288445",
+    "poster": "https://image.tmdb.org/t/p/w500/pu2VxGlpGwffOx292w18b1tv96j.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "Movie",
+    "rank": 4,
+    "title": "The Furious",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1280738",
+    "poster": "https://image.tmdb.org/t/p/w500/ivQ1Z3lI1xWvAeGDHBw3CCYZDGJ.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "Movie",
+    "rank": 5,
+    "title": "Ant-Man",
+    "year": "2015",
+    "url": "https://www.themoviedb.org/movie/102899",
+    "poster": "https://image.tmdb.org/t/p/w500/rQRnQfUl3kfp78nCWq8Ks04vnq1.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "Movie",
+    "rank": 6,
+    "title": "Star Wars: The Force Awakens",
+    "year": "2015",
+    "url": "https://www.themoviedb.org/movie/140607",
+    "poster": "https://image.tmdb.org/t/p/w500/wqnLdwVXoBjKibFRR5U3y0aDUhs.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "Movie",
+    "rank": 7,
+    "title": "Pixels",
+    "year": "2015",
+    "url": "https://www.themoviedb.org/movie/257344",
+    "poster": "https://image.tmdb.org/t/p/w500/d26S5EfVXLNxRXqyFy1yyl3qRq3.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "Movie",
+    "rank": 8,
+    "title": "In the Grey",
+    "year": "2026",
+    "url": "https://www.themoviedb.org/movie/1122573",
+    "poster": "https://image.tmdb.org/t/p/w500/dQgIcW6Th08kMRf2HBoYWoFE6OD.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "Movie",
+    "rank": 9,
+    "title": "Ted",
+    "year": "2012",
+    "url": "https://www.themoviedb.org/movie/72105",
+    "poster": "https://image.tmdb.org/t/p/w500/1QVZXQQHCEIj8lyUhdBYd2qOYtq.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "Movie",
+    "rank": 10,
+    "title": "Training Day",
+    "year": "2001",
+    "url": "https://www.themoviedb.org/movie/2034",
+    "poster": "https://image.tmdb.org/t/p/w500/bUeiwBQdupBLQthMCHKV7zv56uv.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "TV Show",
+    "rank": 1,
+    "title": "Outlander",
+    "year": "2014",
+    "url": "https://www.themoviedb.org/tv/56570",
+    "poster": "https://image.tmdb.org/t/p/w500/oftZNfyTVNU7IfOqoGLoT8MGvNs.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "TV Show",
+    "rank": 2,
+    "title": "Spartacus",
+    "year": "2010",
+    "url": "https://www.themoviedb.org/tv/46296",
+    "poster": "https://image.tmdb.org/t/p/w500/c2GKN4VHCj1dnjFMANRpGkCVBae.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "TV Show",
+    "rank": 3,
+    "title": "Wagon Train",
+    "year": "1957",
+    "url": "https://www.themoviedb.org/tv/6081",
+    "poster": "https://image.tmdb.org/t/p/w500/csC6kMTKWmOcy9nKZEgdwd7Frb9.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "TV Show",
+    "rank": 4,
+    "title": "Power",
+    "year": "2014",
+    "url": "https://www.themoviedb.org/tv/54650",
+    "poster": "https://image.tmdb.org/t/p/w500/ctftzvyj8b0odco7EoS9VfJhf7K.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "TV Show",
+    "rank": 5,
+    "title": "Maverick",
+    "year": "1957",
+    "url": "https://www.themoviedb.org/tv/953",
+    "poster": "https://image.tmdb.org/t/p/w500/psVbZjMHt9f9X7EIks9IQdCMZke.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "TV Show",
+    "rank": 6,
+    "title": "Cheyenne",
+    "year": "1955",
+    "url": "https://www.themoviedb.org/tv/947",
+    "poster": "https://image.tmdb.org/t/p/w500/osdglTGStAMbThkUsVJ0DRzvwrq.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "TV Show",
+    "rank": 7,
+    "title": "Black Sails",
+    "year": "2014",
+    "url": "https://www.themoviedb.org/tv/47665",
+    "poster": "https://image.tmdb.org/t/p/w500/mZcSwrDdw6cdOVgXm496DgwrQcQ.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "TV Show",
+    "rank": 8,
+    "title": "P-Valley",
+    "year": "2020",
+    "url": "https://www.themoviedb.org/tv/87017",
+    "poster": "https://image.tmdb.org/t/p/w500/hzPPQDIQ0enPkJj9ufCGJtgi570.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "TV Show",
+    "rank": 9,
+    "title": "Sweetpea",
+    "year": "2024",
+    "url": "https://www.themoviedb.org/tv/218347",
+    "poster": "https://image.tmdb.org/t/p/w500/A4A0juWk4ofqP6Q0TFY6CRhcCAa.jpg"
+  },
+  {
+    "chart_date": "2026-12-27",
+    "service": "Starz",
+    "type": "TV Show",
+    "rank": 10,
+    "title": "Ash vs Evil Dead",
+    "year": "2015",
+    "url": "https://www.themoviedb.org/tv/62264",
+    "poster": "https://image.tmdb.org/t/p/w500/9tNtSk46s3f1ePr59p0JG6uacc8.jpg"
+  }
+]
